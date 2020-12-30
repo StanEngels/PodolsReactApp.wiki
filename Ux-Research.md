@@ -27,7 +27,7 @@ These named points above are going to result in my application giving responses 
 **Wireframe**\
 Here is an overal wireframe to give guiding in how the application layout will become. It makes it clear and simple for the user to see what he can do.
  
-![Podols Wireframe]()
+![Podols Wireframe](https://i.imgur.com/eNNmt3I.png)
 
 **Sources**\
 [Front-End Development: What is JavaScript? And what do we mean by UX?: S-DB-IPS3-S3-DB01](https://fhict.instructure.com/courses/10455/pages/front-end-development-what-is-javascript-and-what-do-we-mean-by-ux?module_item_id=542151)\
